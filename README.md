@@ -19,6 +19,21 @@ Email Me 👉 ✉️ **kgbagul246@gmail.com** For Collaboration/Project or Anyth
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=krushna1-web&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 
+## 🐍 GitHub Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/krushna1-web/krushna1-web/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/krushna1-web/krushna1-web/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake"
+      src="https://raw.githubusercontent.com/krushna1-web/krushna1-web/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
+
+
+
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
